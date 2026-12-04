@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://esculturalana.com/sitemap.xml
+Sitemap: https://alejcp.github.io/esculturalana/sitemap.xml
