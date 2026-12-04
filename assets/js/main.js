@@ -271,7 +271,13 @@
   function renderGallery(filter = "all") {
     if (!galleryGrid) return;
     const works = CONFIG.galleryWorks || [];
-    const filtered = filter === "all" ? works : works.filter((w) => w.category === filter);
+    const filtered =
+      filter === "all"
+        ? works
+        : works.filter((w) => {
+            if (Array.isArray(w.categories)) return w.categories.includes(filter);
+            return w.category === filter;
+          });
 
     galleryGrid.innerHTML = "";
 
