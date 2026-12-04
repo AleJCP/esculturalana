@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /brand-kit-esculturalana/
 
 Sitemap: https://alejcp.github.io/esculturalana/sitemap.xml

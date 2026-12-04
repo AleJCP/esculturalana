@@ -1,0 +1,60 @@
+======================================================================
+   BRAND KIT OFICIAL — ESCULTURALANA (Alana · Escultura en Cabello)
+======================================================================
+
+1. PALETA DE COLORES OFICIAL
+----------------------------------------------------------------------
+- Ónix / Obsidiana (Fondo principal):  #0E0D0C   | RGB(14, 13, 12)
+- Grafito Humo (Superficies):          #151311   | RGB(21, 19, 17)
+- Oro Satinado (Acento principal):     #C9A66B   | RGB(201, 166, 107)
+- Oro Champán (Brillos / Degradado):   #E8D2A6   | RGB(232, 210, 166)
+- Oro Viejo (Sobre fondos claros):     #B5945B   | RGB(181, 148, 91)
+- Hueso Editorial (Textos en oscuro):  #EDE7DC   | RGB(237, 231, 220)
+- Marfil Alabastro (Fondos claros):    #F6F3EE   | RGB(246, 243, 238)
+
+2. TIPOGRAFÍA DE MARCA (Google Fonts)
+----------------------------------------------------------------------
+- Títulos y Editorial:  Cormorant Garamond (Regular / Medium / Italic)
+- Textos e Interfaz:    Plus Jakarta Sans (Light / Regular / Medium)
+
+3. CONTENIDO DE ESTA CARPETA
+----------------------------------------------------------------------
+[01-vectores-svg/]  --> VECTORES REALES (Curvas Bézier editables en
+                        Illustrator, CorelDRAW, Figma, Inkscape, Canva.
+                        Escalables a cualquier tamaño sin pixelarse.)
+  - isotipo-oro.svg
+  - isotipo-obsidiana-oro.svg  (2 capas editables: obsidiana + oro)
+  - isotipo-blanco.svg
+  - isotipo-negro.svg
+  - logo-completo-oro.svg
+  - logo-completo-obsidiana-oro.svg (2 capas editables)
+  - logo-completo-blanco.svg
+  - logo-completo-negro.svg
+  - logo-horizontal-oro.svg
+  - logo-horizontal-obsidiana-oro.svg (2 capas editables)
+  - logo-horizontal-blanco.svg
+  - logo-horizontal-negro.svg
+
+[02-isotipos-png/]  --> Monograma "A" en alta resolución (fondo transparente)
+  - isotipo-oro-transparente.png
+  - isotipo-obsidiana-oro-transparente.png
+  - isotipo-blanco-marca-agua.png   (marca de agua universal para fotos)
+  - isotipo-negro-transparente.png
+
+[03-logos-completos-png/]  --> Logos verticales y horizontales en PNG 3x
+  - logo-completo-oro-transparente.png
+  - logo-completo-obsidiana-oro-transparente.png
+  - logo-completo-blanco-transparente.png
+  - logo-completo-negro-transparente.png
+  - logo-horizontal-oro-transparente.png
+  - logo-horizontal-obsidiana-oro-transparente.png
+
+[04-avatares-redes-1080/]  --> Cuadrados 1080x1080 px listos para
+                               WhatsApp Business, Instagram y Threads
+  - avatar-isotipo-fondo-oscuro-1080.png
+  - avatar-isotipo-fondo-marfil-1080.png
+  - avatar-logo-fondo-oscuro-1080.png
+  - avatar-logo-fondo-marfil-1080.png
+
+[ver-kit-de-marca.html]  --> Abre este archivo en tu navegador para ver
+                             todos los vectores y PNGs en una sola vista.
