@@ -123,9 +123,10 @@
   function composeBookingMessage() {
     const name = (nameInput?.value || "").trim();
     const service = serviceHidden?.value || "Alta Novia & Ceremonias";
-    const dateText = formatDateEs(dateInput?.value || "");
-    const location = locationSelect?.value || "Punto Fijo, Falcón";
-    const style = styleSelect?.value || "Diseño 100% personalizado a medida";
+    const rawDate = dateInput?.value || "";
+    const dateText = formatDateEs(rawDate);
+    const location = locationSelect?.value || "";
+    const style = (styleSelect?.value || "").trim();
     const wantsAccessory = Boolean(accessoryCheck?.checked);
     const wantsTrial = Boolean(trialCheck?.checked);
     const notes = (notesInput?.value || "").trim();
@@ -134,12 +135,18 @@
       `¡Hola Alana! Me gustaría agendar una cita en *${CONFIG.brandName}* ✨`,
       "",
       `• *Nombre:* ${name || "[Tu nombre]"}`,
-      `• *Servicio:* ${service}`,
-      `• *Inspiración:* ${style}`,
-      `• *Fecha tentativa:* ${dateText}`,
-      `• *Ubicación:* ${location}`
+      `• *Servicio:* ${service}`
     ];
 
+    if (style) {
+      lines.push(`• *Inspiración:* ${style}`);
+    }
+    if (rawDate || locationSelect) {
+      lines.push(`• *Fecha tentativa:* ${dateText}`);
+    }
+    if (location) {
+      lines.push(`• *Ubicación:* ${location}`);
+    }
     if (wantsAccessory) {
       lines.push("• *Accesorio artesanal:* Sí, deseo asesoría para pieza a medida.");
     }
@@ -210,10 +217,12 @@
     if (service) setSelectedService(service);
     if (date && dateInput) dateInput.value = date;
     if (style && styleSelect) {
-      const exists = Array.from(styleSelect.options).some((opt) => opt.value === style);
-      if (!exists) {
-        const opt = new Option(style, style);
-        styleSelect.add(opt);
+      if (styleSelect.tagName === "SELECT") {
+        const exists = Array.from(styleSelect.options).some((opt) => opt.value === style);
+        if (!exists) {
+          const opt = new Option(style, style);
+          styleSelect.add(opt);
+        }
       }
       styleSelect.value = style;
     }
@@ -270,14 +279,20 @@
 
   function renderGallery(filter = "all") {
     if (!galleryGrid) return;
+    const isCompact = galleryGrid.dataset.compact === "true";
     const works = CONFIG.galleryWorks || [];
-    const filtered =
+    let filtered =
       filter === "all"
         ? works
         : works.filter((w) => {
             if (Array.isArray(w.categories)) return w.categories.includes(filter);
             return w.category === filter;
           });
+
+    // En la vista resumida "Todas", mostrar las 6 obras más representativas (cuadrícula limpia 2x3)
+    if (isCompact && filter === "all") {
+      filtered = filtered.slice(0, 6);
+    }
 
     galleryGrid.innerHTML = "";
 
@@ -296,10 +311,14 @@
             <p class="work-caption">${work.caption}</p>
           </div>
         </div>
-        <div class="work-footer">
+        ${
+          isCompact
+            ? ""
+            : `<div class="work-footer">
           <button type="button" class="work-btn-text" data-open-work="${work.id}">Ver detalle</button>
           <button type="button" class="work-btn-inspire" data-inspire-work="${work.id}">Inspirarme &rarr;</button>
-        </div>
+        </div>`
+        }
       `;
       galleryGrid.appendChild(card);
     });
