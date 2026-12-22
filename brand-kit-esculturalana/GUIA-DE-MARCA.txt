@@ -56,5 +56,13 @@
   - avatar-logo-fondo-oscuro-1080.png
   - avatar-logo-fondo-marfil-1080.png
 
+[05-descargas-hd/]  --> Exportaciones en HD (2160px a 3044px) listas para
+                        descarga directa desde ver-kit-de-marca.html:
+  - png/  (PNG HD con fondo transparente para logos/isotipos y 2160x2160
+           para avatares)
+  - jpg/  (JPG HD en calidad 95% con el mismo fondo Ónix #0E0D0C o Marfil
+           Alabastro #F6F3EE mostrado en cada tarjeta)
+
 [ver-kit-de-marca.html]  --> Abre este archivo en tu navegador para ver
-                             todos los vectores y PNGs en una sola vista.
+                             y descargar todos los vectores SVG, PNG HD
+                             y JPG HD en una sola vista.

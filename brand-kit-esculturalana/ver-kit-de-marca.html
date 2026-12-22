@@ -20,9 +20,16 @@
     .stage.dark { background: #0E0D0C; }
     .stage.light { background: #F6F3EE; }
     .stage img { max-width: 100%; max-height: 155px; object-fit: contain; }
-    .meta { padding: .9rem 1rem; display: flex; justify-content: space-between; align-items: center; gap: .75rem; border-top: 1px solid rgba(237,231,220,.08); font-size: .82rem; }
-    .meta a { color: #E8D2A6; text-decoration: none; border: 1px solid rgba(201,166,107,.4); padding: .3rem .65rem; border-radius: 999px; white-space: nowrap; }
-    .meta a:hover { background: var(--gold); color: #12100E; }
+    .meta { padding: .85rem 1rem .95rem; display: flex; flex-direction: column; gap: .6rem; border-top: 1px solid rgba(237,231,220,.08); font-size: .84rem; }
+    .meta-title { color: var(--ivory); font-weight: 500; }
+    .actions { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .btn { display: inline-flex; align-items: center; gap: .35rem; color: #E8D2A6; text-decoration: none; border: 1px solid rgba(201,166,107,.42); padding: .3rem .65rem; border-radius: 999px; font-size: .75rem; font-weight: 500; letter-spacing: .02em; white-space: nowrap; transition: background .16s ease, color .16s ease, border-color .16s ease; }
+    .btn:hover { background: var(--gold); border-color: var(--gold); color: #12100E; }
+    .btn.btn-jpg { color: var(--ivory); border-color: rgba(237,231,220,.28); }
+    .btn.btn-jpg:hover { background: var(--ivory); border-color: var(--ivory); color: #12100E; }
+    .bg-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(201,166,107,.65); }
+    .bg-dot.dark { background: #0E0D0C; }
+    .bg-dot.light { background: #F6F3EE; }
     .swatches { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 1rem; }
     .swatch { display: flex; align-items: center; gap: .6rem; padding: .45rem .8rem; border-radius: 999px; border: 1px solid rgba(237,231,220,.1); background: var(--card); font-size: .8rem; }
     .dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2); }
@@ -32,7 +39,7 @@
   <div class="wrap">
     <header>
       <h1>ESCULTURALANA — BRAND KIT</h1>
-      <p>Vectores SVG reales (curvas Bézier editables), isotipos PNG transparentes, logos completos y avatares 1080×1080.</p>
+      <p>Vectores SVG reales (curvas Bézier editables), descargas en HD en PNG transparente y JPG con el mismo fondo de cada tarjeta (#0E0D0C / #F6F3EE), y avatares cuadrados HD.</p>
       <div class="swatches">
         <span class="swatch"><span class="dot" style="background:#0E0D0C"></span>Ónix #0E0D0C</span>
         <span class="swatch"><span class="dot" style="background:#C9A66B"></span>Oro Satinado #C9A66B</span>
@@ -42,36 +49,224 @@
       </div>
     </header>
 
-    <h2>01. Vectores SVG (Escalables al infinito — Illustrator / Figma / Canva / Impresión)</h2>
+    <h2>01. Vectores SVG (Escalables al infinito · Descarga en SVG, PNG HD o JPG HD)</h2>
     <div class="grid">
-      <div class="tile"><div class="stage dark"><img src="01-vectores-svg/isotipo-oro.svg" alt="Isotipo Oro SVG"></div><div class="meta"><span>Isotipo Oro (.svg)</span><a href="01-vectores-svg/isotipo-oro.svg" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage light"><img src="01-vectores-svg/isotipo-obsidiana-oro.svg" alt="Isotipo Bicolor SVG"></div><div class="meta"><span>Isotipo Bicolor (.svg)</span><a href="01-vectores-svg/isotipo-obsidiana-oro.svg" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage dark"><img src="01-vectores-svg/isotipo-blanco.svg" alt="Isotipo Blanco SVG"></div><div class="meta"><span>Isotipo Blanco (.svg)</span><a href="01-vectores-svg/isotipo-blanco.svg" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage light"><img src="01-vectores-svg/isotipo-negro.svg" alt="Isotipo Negro SVG"></div><div class="meta"><span>Isotipo Negro (.svg)</span><a href="01-vectores-svg/isotipo-negro.svg" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage dark"><img src="01-vectores-svg/logo-completo-oro.svg" alt="Logo Completo Oro SVG"></div><div class="meta"><span>Logo Completo Oro (.svg)</span><a href="01-vectores-svg/logo-completo-oro.svg" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage light"><img src="01-vectores-svg/logo-completo-obsidiana-oro.svg" alt="Logo Completo Bicolor SVG"></div><div class="meta"><span>Logo Bicolor (.svg)</span><a href="01-vectores-svg/logo-completo-obsidiana-oro.svg" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage dark"><img src="01-vectores-svg/logo-horizontal-oro.svg" alt="Logo Horizontal Oro SVG"></div><div class="meta"><span>Horizontal Oro (.svg)</span><a href="01-vectores-svg/logo-horizontal-oro.svg" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage light"><img src="01-vectores-svg/logo-horizontal-obsidiana-oro.svg" alt="Logo Horizontal Bicolor SVG"></div><div class="meta"><span>Horizontal Bicolor (.svg)</span><a href="01-vectores-svg/logo-horizontal-obsidiana-oro.svg" download>Descargar</a></div></div>
+      <div class="tile">
+        <div class="stage dark"><img src="01-vectores-svg/isotipo-oro.svg" alt="Isotipo Oro SVG"></div>
+        <div class="meta">
+          <span class="meta-title">Isotipo Oro</span>
+          <div class="actions">
+            <a class="btn" href="01-vectores-svg/isotipo-oro.svg" download title="Descargar vector SVG editable">SVG</a>
+            <a class="btn" href="05-descargas-hd/png/isotipo-oro-hd.png" download title="Descargar PNG HD transparente (2450×2030 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/isotipo-oro-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2400×1800 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="01-vectores-svg/isotipo-obsidiana-oro.svg" alt="Isotipo Bicolor SVG"></div>
+        <div class="meta">
+          <span class="meta-title">Isotipo Bicolor</span>
+          <div class="actions">
+            <a class="btn" href="01-vectores-svg/isotipo-obsidiana-oro.svg" download title="Descargar vector SVG editable">SVG</a>
+            <a class="btn" href="05-descargas-hd/png/isotipo-obsidiana-oro-hd.png" download title="Descargar PNG HD transparente (2460×2040 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/isotipo-obsidiana-oro-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2400×1800 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage dark"><img src="01-vectores-svg/isotipo-blanco.svg" alt="Isotipo Blanco SVG"></div>
+        <div class="meta">
+          <span class="meta-title">Isotipo Blanco</span>
+          <div class="actions">
+            <a class="btn" href="01-vectores-svg/isotipo-blanco.svg" download title="Descargar vector SVG editable">SVG</a>
+            <a class="btn" href="05-descargas-hd/png/isotipo-blanco-hd.png" download title="Descargar PNG HD transparente (2450×2030 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/isotipo-blanco-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2400×1800 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="01-vectores-svg/isotipo-negro.svg" alt="Isotipo Negro SVG"></div>
+        <div class="meta">
+          <span class="meta-title">Isotipo Negro</span>
+          <div class="actions">
+            <a class="btn" href="01-vectores-svg/isotipo-negro.svg" download title="Descargar vector SVG editable">SVG</a>
+            <a class="btn" href="05-descargas-hd/png/isotipo-negro-hd.png" download title="Descargar PNG HD transparente (2450×2030 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/isotipo-negro-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2400×1800 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage dark"><img src="01-vectores-svg/logo-completo-oro.svg" alt="Logo Completo Oro SVG"></div>
+        <div class="meta">
+          <span class="meta-title">Logo Completo Oro</span>
+          <div class="actions">
+            <a class="btn" href="01-vectores-svg/logo-completo-oro.svg" download title="Descargar vector SVG editable">SVG</a>
+            <a class="btn" href="05-descargas-hd/png/logo-completo-oro-hd.png" download title="Descargar PNG HD transparente (2705×1610 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/logo-completo-oro-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2400×1600 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="01-vectores-svg/logo-completo-obsidiana-oro.svg" alt="Logo Completo Bicolor SVG"></div>
+        <div class="meta">
+          <span class="meta-title">Logo Completo Bicolor</span>
+          <div class="actions">
+            <a class="btn" href="01-vectores-svg/logo-completo-obsidiana-oro.svg" download title="Descargar vector SVG editable">SVG</a>
+            <a class="btn" href="05-descargas-hd/png/logo-completo-obsidiana-oro-hd.png" download title="Descargar PNG HD transparente (2710×1610 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/logo-completo-obsidiana-oro-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2400×1600 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage dark"><img src="01-vectores-svg/logo-horizontal-oro.svg" alt="Logo Horizontal Oro SVG"></div>
+        <div class="meta">
+          <span class="meta-title">Horizontal Oro</span>
+          <div class="actions">
+            <a class="btn" href="01-vectores-svg/logo-horizontal-oro.svg" download title="Descargar vector SVG editable">SVG</a>
+            <a class="btn" href="05-descargas-hd/png/logo-horizontal-oro-hd.png" download title="Descargar PNG HD transparente (3044×676 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/logo-horizontal-oro-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2800×1000 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="01-vectores-svg/logo-horizontal-obsidiana-oro.svg" alt="Logo Horizontal Bicolor SVG"></div>
+        <div class="meta">
+          <span class="meta-title">Horizontal Bicolor</span>
+          <div class="actions">
+            <a class="btn" href="01-vectores-svg/logo-horizontal-obsidiana-oro.svg" download title="Descargar vector SVG editable">SVG</a>
+            <a class="btn" href="05-descargas-hd/png/logo-horizontal-obsidiana-oro-hd.png" download title="Descargar PNG HD transparente (3044×676 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/logo-horizontal-obsidiana-oro-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2800×1000 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <h2>02. Isotipos y Logos PNG (Alta resolución 3× · Fondo transparente)</h2>
+    <h2>02. Isotipos y Logos Acabado Metálico (PNG HD transparente · JPG HD con fondo)</h2>
     <div class="grid">
-      <div class="tile"><div class="stage dark"><img src="02-isotipos-png/isotipo-oro-transparente.png" alt="Isotipo Oro PNG"></div><div class="meta"><span>Isotipo Oro (.png)</span><a href="02-isotipos-png/isotipo-oro-transparente.png" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage light"><img src="02-isotipos-png/isotipo-obsidiana-oro-transparente.png" alt="Isotipo Bicolor PNG"></div><div class="meta"><span>Isotipo Bicolor (.png)</span><a href="02-isotipos-png/isotipo-obsidiana-oro-transparente.png" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage dark"><img src="02-isotipos-png/isotipo-blanco-marca-agua.png" alt="Isotipo Marca de Agua PNG"></div><div class="meta"><span>Marca de Agua Blanca</span><a href="02-isotipos-png/isotipo-blanco-marca-agua.png" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage light"><img src="02-isotipos-png/isotipo-negro-transparente.png" alt="Isotipo Negro PNG"></div><div class="meta"><span>Isotipo Negro (.png)</span><a href="02-isotipos-png/isotipo-negro-transparente.png" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage dark"><img src="03-logos-completos-png/logo-completo-oro-transparente.png" alt="Logo Completo Oro PNG"></div><div class="meta"><span>Logo Completo Oro</span><a href="03-logos-completos-png/logo-completo-oro-transparente.png" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage light"><img src="03-logos-completos-png/logo-completo-obsidiana-oro-transparente.png" alt="Logo Bicolor PNG"></div><div class="meta"><span>Logo Completo Bicolor</span><a href="03-logos-completos-png/logo-completo-obsidiana-oro-transparente.png" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage dark"><img src="03-logos-completos-png/logo-horizontal-oro-transparente.png" alt="Logo Horizontal Oro PNG"></div><div class="meta"><span>Logo Horizontal Oro</span><a href="03-logos-completos-png/logo-horizontal-oro-transparente.png" download>Descargar</a></div></div>
-      <div class="tile"><div class="stage light"><img src="03-logos-completos-png/logo-horizontal-obsidiana-oro-transparente.png" alt="Logo Horizontal Bicolor PNG"></div><div class="meta"><span>Horizontal Bicolor</span><a href="03-logos-completos-png/logo-horizontal-obsidiana-oro-transparente.png" download>Descargar</a></div></div>
+      <div class="tile">
+        <div class="stage dark"><img src="02-isotipos-png/isotipo-oro-transparente.png" alt="Isotipo Oro PNG"></div>
+        <div class="meta">
+          <span class="meta-title">Isotipo Oro Metálico</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/isotipo-oro-metalico-hd.png" download title="Descargar PNG HD transparente (2400×1989 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/isotipo-oro-metalico-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2400×1800 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="02-isotipos-png/isotipo-obsidiana-oro-transparente.png" alt="Isotipo Bicolor PNG"></div>
+        <div class="meta">
+          <span class="meta-title">Isotipo Bicolor Metálico</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/isotipo-obsidiana-oro-metalico-hd.png" download title="Descargar PNG HD transparente (2400×1990 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/isotipo-obsidiana-oro-metalico-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2400×1800 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage dark"><img src="02-isotipos-png/isotipo-blanco-marca-agua.png" alt="Isotipo Marca de Agua PNG"></div>
+        <div class="meta">
+          <span class="meta-title">Marca de Agua Blanca</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/isotipo-blanco-hd.png" download="isotipo-blanco-marca-agua-hd.png" title="Descargar PNG HD transparente (2450×2030 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/isotipo-blanco-hd.jpg" download="isotipo-blanco-marca-agua-hd.jpg" title="Descargar JPG HD con fondo Ónix #0E0D0C (2400×1800 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="02-isotipos-png/isotipo-negro-transparente.png" alt="Isotipo Negro PNG"></div>
+        <div class="meta">
+          <span class="meta-title">Isotipo Negro</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/isotipo-negro-hd.png" download title="Descargar PNG HD transparente (2450×2030 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/isotipo-negro-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2400×1800 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage dark"><img src="03-logos-completos-png/logo-completo-oro-transparente.png" alt="Logo Completo Oro PNG"></div>
+        <div class="meta">
+          <span class="meta-title">Logo Completo Oro</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/logo-completo-oro-metalico-hd.png" download title="Descargar PNG HD transparente (2700×1607 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/logo-completo-oro-metalico-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2400×1600 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="03-logos-completos-png/logo-completo-obsidiana-oro-transparente.png" alt="Logo Bicolor PNG"></div>
+        <div class="meta">
+          <span class="meta-title">Logo Completo Bicolor</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/logo-completo-obsidiana-oro-metalico-hd.png" download title="Descargar PNG HD transparente (2700×1604 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/logo-completo-obsidiana-oro-metalico-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2400×1600 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage dark"><img src="03-logos-completos-png/logo-horizontal-oro-transparente.png" alt="Logo Horizontal Oro PNG"></div>
+        <div class="meta">
+          <span class="meta-title">Logo Horizontal Oro</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/logo-horizontal-oro-metalico-hd.png" download title="Descargar PNG HD transparente (3000×667 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/logo-horizontal-oro-metalico-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2800×1000 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="03-logos-completos-png/logo-horizontal-obsidiana-oro-transparente.png" alt="Logo Horizontal Bicolor PNG"></div>
+        <div class="meta">
+          <span class="meta-title">Horizontal Bicolor</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/logo-horizontal-obsidiana-oro-metalico-hd.png" download title="Descargar PNG HD transparente (3000×667 px)">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/logo-horizontal-obsidiana-oro-metalico-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2800×1000 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <h2>03. Avatares 1080×1080 (WhatsApp Business / Instagram / Threads)</h2>
+    <h2>03. Avatares HD 2160×2160 (WhatsApp Business / Instagram / Threads)</h2>
     <div class="grid">
-      <div class="tile"><div class="stage dark"><img src="04-avatares-redes-1080/avatar-isotipo-fondo-oscuro-1080.png" alt="Avatar Isotipo Oscuro"></div><div class="meta"><span>Avatar Isotipo Oscuro</span><a href="04-avatares-redes-1080/avatar-isotipo-fondo-oscuro-1080.png" download>PNG</a></div></div>
-      <div class="tile"><div class="stage light"><img src="04-avatares-redes-1080/avatar-isotipo-fondo-marfil-1080.png" alt="Avatar Isotipo Marfil"></div><div class="meta"><span>Avatar Isotipo Marfil</span><a href="04-avatares-redes-1080/avatar-isotipo-fondo-marfil-1080.png" download>PNG</a></div></div>
-      <div class="tile"><div class="stage dark"><img src="04-avatares-redes-1080/avatar-logo-fondo-oscuro-1080.png" alt="Avatar Logo Oscuro"></div><div class="meta"><span>Avatar Logo Oscuro</span><a href="04-avatares-redes-1080/avatar-logo-fondo-oscuro-1080.png" download>PNG</a></div></div>
-      <div class="tile"><div class="stage light"><img src="04-avatares-redes-1080/avatar-logo-fondo-marfil-1080.png" alt="Avatar Logo Marfil"></div><div class="meta"><span>Avatar Logo Marfil</span><a href="04-avatares-redes-1080/avatar-logo-fondo-marfil-1080.png" download>PNG</a></div></div>
+      <div class="tile">
+        <div class="stage dark"><img src="04-avatares-redes-1080/avatar-isotipo-fondo-oscuro-1080.png" alt="Avatar Isotipo Oscuro"></div>
+        <div class="meta">
+          <span class="meta-title">Avatar Isotipo Oscuro</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/avatar-isotipo-fondo-oscuro-hd.png" download title="Descargar PNG HD 2160×2160 px">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/avatar-isotipo-fondo-oscuro-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2160×2160 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="04-avatares-redes-1080/avatar-isotipo-fondo-marfil-1080.png" alt="Avatar Isotipo Marfil"></div>
+        <div class="meta">
+          <span class="meta-title">Avatar Isotipo Marfil</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/avatar-isotipo-fondo-marfil-hd.png" download title="Descargar PNG HD 2160×2160 px">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/avatar-isotipo-fondo-marfil-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2160×2160 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage dark"><img src="04-avatares-redes-1080/avatar-logo-fondo-oscuro-1080.png" alt="Avatar Logo Oscuro"></div>
+        <div class="meta">
+          <span class="meta-title">Avatar Logo Oscuro</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/avatar-logo-fondo-oscuro-hd.png" download title="Descargar PNG HD 2160×2160 px">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/avatar-logo-fondo-oscuro-hd.jpg" download title="Descargar JPG HD con fondo Ónix #0E0D0C (2160×2160 px)"><span class="bg-dot dark"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
+      <div class="tile">
+        <div class="stage light"><img src="04-avatares-redes-1080/avatar-logo-fondo-marfil-1080.png" alt="Avatar Logo Marfil"></div>
+        <div class="meta">
+          <span class="meta-title">Avatar Logo Marfil</span>
+          <div class="actions">
+            <a class="btn" href="05-descargas-hd/png/avatar-logo-fondo-marfil-hd.png" download title="Descargar PNG HD 2160×2160 px">PNG HD</a>
+            <a class="btn btn-jpg" href="05-descargas-hd/jpg/avatar-logo-fondo-marfil-hd.jpg" download title="Descargar JPG HD con fondo Alabastro #F6F3EE (2160×2160 px)"><span class="bg-dot light"></span>JPG HD</a>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </body>
